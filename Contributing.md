@@ -7,6 +7,7 @@
 * Make sure `Advanced Combat Logging` is enabled in the client options
 * Activate combat log recording by typing `/combatlog`. This will print out a message like `Combat being logged to Logs\WoWCombatLog.txt`. Note that you can toggle the logging off by typing `/combatlog` again. This is useful if you want to take a break and go do other stuff or do something that you don't want to taint the logged hits
 * Go hit some mobs that fit the level you want to test. For a more efficient use of your time it's recommended to not actually kill the mob but reset it every time it's about to die
+* Make sure you don't have any temporary buffs that increase crit or hit (+crit% / +agi / +hit% / etc.) and if someone buffs you click them off
 * *DO NOT* attack mobs below level 10; they have a modifier that reduces their total avoidance based on their level.
 * It's OK to use skills or attacks which cause the mob to be unable to parry/dodge/block, like stuns/incapacitates/etc. we can filter out these time segments using aura applied/removed messages
 * It's OK and even encouraged to use special attacks or spells; we can filter all that out and extract just the white hits from the combat log, and even do analysis on the special attacks themselves
